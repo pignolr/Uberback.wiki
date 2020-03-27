@@ -16,6 +16,7 @@ Each data (text and image) is with the following format:
 * content: Data content to be analyzed
 * nb: Number of data recurrences
 
+***
 Example of request:
 |key|value|
 |---|---|
